@@ -276,7 +276,8 @@ export const mindPricing = {
   eyebrow: "Prezzi trasparenti",
   title: "30 giorni gratis, poi scegli il tuo piano",
   subtitle:
-    "Prova tutte le funzionalità per 30 giorni senza carta di credito. Al termine scegli se abbonarti: 49 € al mese, 132 € ogni trimestre oppure 480 € all’anno.",
+    "Prova tutte le funzionalità per 30 giorni senza carta di credito. Al termine scegli se abbonarti: 49 € + IVA al mese, 132 € + IVA ogni trimestre oppure 480 € + IVA all’anno.",
+  vatLabel: "+ IVA",
   access: {
     title: "Il tuo lavoro resta consultabile, anche senza abbonamento",
     body: "Se l’abbonamento scade, mantieni l’accesso a vita ai dati già presenti nel tuo account, in sola visualizzazione e senza dover rinnovare.",
@@ -339,7 +340,7 @@ export const mindFaq = {
       id: "prova",
       question: "Come funziona la prova gratuita?",
       answer:
-        "Puoi provare gratuitamente tutte le funzionalità per 30 giorni, senza carta di credito. Al termine puoi scegliere il mensile a 49 €, il trimestrale a 132 € (44 €/mese) o l’annuale a 480 € (40 €/mese), oppure interrompere senza costi.",
+        "Puoi provare gratuitamente tutte le funzionalità per 30 giorni, senza carta di credito. Al termine puoi scegliere il mensile a 49 € + IVA, il trimestrale a 132 € + IVA (44 €/mese) o l’annuale a 480 € + IVA (40 €/mese), oppure interrompere senza costi.",
     },
     {
       id: "accesso-dopo-scadenza",

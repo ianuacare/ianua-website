@@ -91,7 +91,17 @@
 }
 
 .price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
   margin: 0;
+}
+
+.vat {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--mind-muted);
 }
 
 .amount {

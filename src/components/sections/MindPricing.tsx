@@ -53,6 +53,7 @@ export function MindPricing() {
               <h3 className={styles.planName}>{plan.name}</h3>
               <p className={styles.price}>
                 <span className={styles.amount}>€{formatEuro(plan.price)}</span>
+                <span className={styles.vat}>{mindPricing.vatLabel}</span>
               </p>
               <p className={styles.billing}>{plan.billingCycle}</p>
 
